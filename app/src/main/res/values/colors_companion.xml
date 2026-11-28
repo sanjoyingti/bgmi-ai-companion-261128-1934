@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Solid colour behind the floating companion windows (overlay panel, dot, tray). -->
+    <color name="window_bg">#F00A1014</color>
+    <color name="window_bg_solid">#FF0A1014</color>
+    <color name="window_stroke">#552BE38A</color>
+</resources>

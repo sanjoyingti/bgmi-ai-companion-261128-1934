@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sanjoy Hack</string>
+    <string name="accessibility_label">BGMI Companion touch layer</string>
+    <string name="accessibility_description">Lets the companion move your aim and counter recoil with real Android gestures. It only reacts while the game is in front.</string>
+    <string name="capture_channel_name">Companion capture</string>
+    <string name="capture_channel_desc">Ongoing notice while the AI is reading the screen.</string>
+    <string name="notif_title">BGMI AI Companion is running</string>
+    <string name="notif_text">Reading the screen in the background. Nothing is uploaded.</string>
+    <string name="notif_action_stop">Stop</string>
+</resources>

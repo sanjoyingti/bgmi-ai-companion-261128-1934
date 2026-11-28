@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="identity_own_app_title">This is a separate app</string>
+    <string name="identity_own_app_body">BGMI AI Companion is its own app (com.arin.bgmicompanion). It installs beside BGMI and never replaces it, never updates it and never changes a game file. If the installer offers \"Update\", choose Install anyway — or uninstall the old copy first.</string>
+    <string name="a11y_restricted_note">Sideloaded apps need App info → ⋮ → Allow restricted settings on Samsung / Android 13+ before the accessibility toggle will stay enabled.</string>
+    <string name="a11y_restricted_title">Toggle snaps back off?</string>
+    <string name="perm_own_identity_check">Own app confirmed</string>
+    <string name="perm_bgmi_checking">Checking whether BGMI is installed…</string>
+    <string name="perm_bgmi_missing">BGMI was not found on this phone</string>
+    <string name="perm_bgmi_present">BGMI is installed</string>
+    <string name="perm_open_bgmi">Open BGMI</string>
+    <string name="perm_reenable_hint">If the toggle switches itself back off, close this app completely, open Settings → Apps once, then return here and try again.</string>
+</resources>
