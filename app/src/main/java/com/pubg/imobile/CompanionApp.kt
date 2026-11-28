@@ -4,7 +4,7 @@ import android.app.Application
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import com.pubg.imobile.data.AppPackages
-import com.aibuilt.sanjoyhacksourcefixed.R
+import com.pubg.imobile.R
 
 class CompanionApp : Application() {
 
